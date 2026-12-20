@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CHE 303 Theory Question Set · Thermodynamics MCQs</title>
+<meta name="description" content="185 multiple-choice theory questions for the CHE 303 Chemical Engineering Thermodynamics final, with answers and explanations.">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<style>
+:root {
+  --navy: #0b1f4b; --ink: #1d2433; --muted: #5b6475; --line: #dbe1ec; --panel: #f6f8fc; --bg: #eef2f8;
+  --good: #2e7d32; --good-bg: #ecf6ec; --bad: #c0392b; --bad-bg: #fdeeee;
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --radius: 10px;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 76px; -webkit-text-size-adjust: 100%; }
+body { margin: 0; font-family: "Helvetica Neue", Helvetica, Arial, system-ui, sans-serif; color: var(--ink); background: var(--bg);
+  font-size: 15.5px; line-height: 1.5; -webkit-font-smoothing: antialiased; }
+a { color: inherit; }
+button { font: inherit; color: inherit; }
+.katex { font-size: 1.06em; }
+.wrap { max-width: 1180px; margin: 0 auto; padding: 0 20px; }
+
+/* hero */
+.hero { background: var(--navy); color: #fff; padding: 44px 0 36px; }
+.kicker { color: #9fb3d9; font-weight: 700; font-size: 13px; letter-spacing: .06em; text-transform: uppercase; }
+.hero h1 { font-size: clamp(30px, 5vw, 44px); line-height: 1.1; margin: 10px 0 8px; letter-spacing: -0.01em; }
+.hero p { margin: 0; color: #d6def0; max-width: 680px; }
+.stats { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 24px; }
+.stat { background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.14); border-radius: var(--radius); padding: 10px 16px; min-width: 120px; }
+.stat b { display: block; font-size: 24px; line-height: 1.1; }
+.stat span { color: #c7d2ea; font-size: 13px; }
+.actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 24px; align-items: center; }
+.btn { display: inline-flex; align-items: center; gap: 8px; border-radius: 8px; padding: 9px 14px; font-weight: 700; font-size: 14px;
+  text-decoration: none; border: 1px solid transparent; cursor: pointer;
+  transition: transform 140ms var(--ease-out), background-color 150ms ease, border-color 150ms ease; }
+.btn:active { transform: scale(0.97); }
+.btn-primary { background: #fff; color: var(--navy); }
+.btn-ghost { background: transparent; color: #fff; border-color: rgba(255,255,255,.35); }
+.seg { display: inline-flex; background: rgba(255,255,255,.1); border: 1px solid rgba(255,255,255,.2); border-radius: 8px; padding: 3px; }
+.seg button { border: 0; background: transparent; color: #d6def0; padding: 6px 12px; border-radius: 6px; font-weight: 700; font-size: 13px; cursor: pointer;
+  transition: background-color 150ms ease, color 150ms ease; }
+.seg button[aria-pressed="true"] { background: #fff; color: var(--navy); }
+
+/* sticky chapter nav */
+.chapnav { position: sticky; top: 0; z-index: 20; background: rgba(255,255,255,.92); backdrop-filter: saturate(1.4) blur(10px);
+  -webkit-backdrop-filter: saturate(1.4) blur(10px); border-bottom: 1px solid var(--line); }
+.chapnav .wrap { display: flex; align-items: center; gap: 8px; overflow-x: auto; padding-top: 10px; padding-bottom: 10px; scrollbar-width: none; }
+.chapnav .wrap::-webkit-scrollbar { display: none; }
+.navlabel { font-weight: 700; color: var(--navy); font-size: 13px; margin-right: 4px; white-space: nowrap; }
+.pill { --c: var(--navy); display: inline-flex; flex-direction: column; align-items: center; gap: 4px; text-decoration: none; min-width: 44px;
+  padding: 5px 8px 6px; border-radius: 8px; border: 1px solid var(--line); background: #fff;
+  transition: background-color 150ms ease, border-color 150ms ease, transform 140ms var(--ease-out); }
+.pill:active { transform: scale(0.96); }
+.pnum { font-weight: 800; font-size: 13px; color: var(--c); line-height: 1; }
+.pill.active { background: var(--c); border-color: var(--c); }
+.pill.active .pnum { color: #fff; }
+.pill.active .pbar { background: rgba(255,255,255,.35); }
+.pill.active .pbar i { background: #fff; }
+.pbar { display: block; width: 100%; height: 4px; border-radius: 4px; background: color-mix(in srgb, var(--c) 16%, #fff); overflow: hidden; }
+.pbar i { display: block; height: 100%; width: 100%; background: var(--c); transform-origin: left center; transform: scaleX(0);
+  transition: transform 320ms var(--ease-out); }
+.pbar.big { height: 6px; margin-top: 8px; background: rgba(255,255,255,.3); }
+.pbar.big i { background: #fff; }
+
+/* sections */
+section { margin: 28px 0; }
+.panel { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 22px; }
+h2.sec-title { font-size: 26px; color: var(--navy); margin: 0 0 4px; }
+.sub { color: var(--muted); margin: 0 0 16px; }
+.toc { display: grid; gap: 10px; }
+.toc-item { --c: var(--navy); display: grid; grid-template-columns: 48px 1fr auto; align-items: center; gap: 14px; text-decoration: none;
+  padding: 12px 16px; border-radius: var(--radius); border: 1px solid var(--line); border-left: 6px solid var(--c);
+  background: color-mix(in srgb, var(--c) 5%, #fff); transition: transform 140ms var(--ease-out), border-color 150ms ease; }
+.toc-item:active { transform: scale(0.99); }
+.toc-num { font-size: 24px; font-weight: 800; color: var(--c); }
+.toc-title { display: block; font-weight: 700; }
+.toc-topics { display: block; color: var(--muted); font-size: 13.5px; }
+.toc-meta { display: grid; justify-items: end; gap: 4px; min-width: 110px; font-size: 13px; color: var(--muted); }
+.toc-meta .pbar { width: 100px; }
+.howto { margin-top: 18px; background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 16px 18px; font-size: 14px; }
+.howto h3 { margin: 0 0 6px; color: var(--navy); font-size: 15px; }
+.howto ul { margin: 0; padding-left: 18px; }
+.howto li { margin: 4px 0; }
+
+.chapter { --c: var(--navy); }
+.chead { display: flex; gap: 20px; justify-content: space-between; align-items: stretch; background: var(--c); color: #fff;
+  border-radius: var(--radius) var(--radius) 0 0; padding: 22px 24px; }
+.ckicker { font-size: 12.5px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; opacity: .8; }
+.chead h2 { margin: 4px 0 6px; font-size: clamp(22px, 3vw, 28px); line-height: 1.15; }
+.ctopics { margin: 0; opacity: .92; font-size: 14px; }
+.cbook { margin: 6px 0 0; opacity: .8; font-size: 13px; }
+.cstat { background: rgba(255,255,255,.14); border-radius: 8px; padding: 12px 16px; min-width: 170px; text-align: center; align-self: center; }
+.cnum { font-size: 30px; font-weight: 800; line-height: 1; }
+.clabel { font-size: 12px; opacity: .85; }
+.cprog { font-size: 12.5px; margin-top: 8px; opacity: .95; }
+.secnav { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; background: #fff; border: 1px solid var(--line); border-top: 0;
+  border-radius: 0 0 var(--radius) var(--radius); padding: 8px 12px; margin-bottom: 16px; }
+.secnav a, .secnav button { font-size: 13px; font-weight: 700; color: var(--navy); text-decoration: none; padding: 5px 10px; border-radius: 6px;
+  border: 1px solid transparent; background: transparent; cursor: pointer; transition: background-color 150ms ease, transform 140ms var(--ease-out); }
+.secnav a:active, .secnav button:active { transform: scale(0.97); }
+.secnav .reset-ch { margin-left: auto; color: var(--muted); font-weight: 600; }
+
+.cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 520px), 1fr)); gap: 16px; align-items: start; }
+.q { background: #fff; border: 1px solid var(--line); border-left: 4px solid var(--c); border-radius: var(--radius); padding: 16px 18px; }
+.qh { display: flex; align-items: center; gap: 10px; margin-bottom: 8px; }
+.qbadge { background: var(--c); color: #fff; font-weight: 800; font-size: 12.5px; border-radius: 5px; padding: 2px 7px; }
+.qsrc { font-size: 12px; font-weight: 700; color: var(--c); letter-spacing: .02em; }
+.q.own .qsrc { color: var(--muted); }
+.stem { margin-bottom: 12px; }
+.opts { display: grid; gap: 7px; }
+.opt { display: grid; grid-template-columns: 26px 1fr; gap: 8px; align-items: start; text-align: left; width: 100%; cursor: pointer;
+  border: 1px solid var(--line); background: #fff; border-radius: 8px; padding: 8px 10px;
+  transition: background-color 150ms ease, border-color 150ms ease, transform 120ms var(--ease-out); }
+.opt:active { transform: scale(0.985); }
+.opt:focus-visible, .btn:focus-visible, .pill:focus-visible, .toc-item:focus-visible, .show:focus-visible { outline: 2px solid var(--c, var(--navy)); outline-offset: 2px; }
+.ol { display: inline-grid; place-items: center; width: 24px; height: 24px; border-radius: 6px; font-weight: 800; font-size: 13px;
+  color: var(--c); background: color-mix(in srgb, var(--c) 10%, #fff); transition: background-color 150ms ease, color 150ms ease; }
+.ot { padding-top: 1px; }
+@media (hover: hover) and (pointer: fine) {
+  .opt:hover { border-color: color-mix(in srgb, var(--c) 55%, #fff); background: color-mix(in srgb, var(--c) 4%, #fff); }
+  .pill:hover { border-color: var(--c); }
+  .toc-item:hover { border-color: var(--c); }
+  .secnav a:hover, .secnav button:hover { background: var(--panel); }
+  .btn-ghost:hover { border-color: #fff; }
+  .show:hover { color: var(--c); }
+  .kcell:hover { border-color: var(--c); }
+}
+.q[data-state] .opt { cursor: default; }
+.q[data-state] .opt:active { transform: none; }
+.opt.is-correct { border-color: var(--good); background: var(--good-bg); }
+.opt.is-correct .ol { background: var(--good); color: #fff; }
+.opt.is-wrong { border-color: var(--bad); background: var(--bad-bg); }
+.opt.is-wrong .ol { background: var(--bad); color: #fff; }
+.q[data-state] .opt:not(.is-correct):not(.is-wrong) { opacity: .62; }
+.qfoot { display: flex; justify-content: flex-end; margin-top: 8px; }
+.show { border: 0; background: transparent; color: var(--muted); font-size: 13px; font-weight: 700; cursor: pointer; padding: 4px 2px;
+  transition: color 150ms ease; }
+.q[data-state] .qfoot { display: none; }
+.reveal { margin-top: 12px; display: grid; gap: 8px;
+  transition: opacity 220ms var(--ease-out), transform 220ms var(--ease-out); }
+.reveal[hidden] { display: none; }
+.reveal:not([hidden]) { opacity: 1; transform: translateY(0); }
+@starting-style { .reveal:not([hidden]) { opacity: 0; transform: translateY(6px); } }
+.answer { background: var(--good-bg); border-left: 3px solid var(--good); border-radius: 6px; padding: 10px 12px; font-size: 14.5px; }
+.answer strong { color: var(--good); }
+.bookfix { background: var(--bad-bg); border-left: 3px solid var(--bad); border-radius: 6px; padding: 10px 12px; font-size: 14.5px; }
+.bookfix strong { color: var(--bad); }
+.verdict { font-weight: 800; margin-right: 4px; }
+
+/* answer key */
+.krow { margin-bottom: 14px; }
+.khead { display: inline-block; font-weight: 800; color: var(--c); text-decoration: none; margin-bottom: 6px; }
+.kcells { display: grid; grid-template-columns: repeat(auto-fill, minmax(64px, 1fr)); gap: 6px; }
+.kcell { display: flex; justify-content: space-between; align-items: center; text-decoration: none; font-size: 13px; padding: 5px 8px;
+  border: 1px solid color-mix(in srgb, var(--c) 35%, #fff); background: color-mix(in srgb, var(--c) 6%, #fff); border-radius: 6px;
+  transition: border-color 150ms ease; }
+.kcell span { color: var(--muted); }
+.kcell b { color: var(--c); }
+.kcell.done-right { background: var(--good-bg); border-color: var(--good); }
+.kcell.done-wrong { background: var(--bad-bg); border-color: var(--bad); }
+.keyhide .kcell b { visibility: hidden; }
+
+footer { color: var(--muted); font-size: 13px; padding: 24px 0 48px; text-align: center; }
+.study .q .qfoot { display: none; }
+
+@media (max-width: 640px) {
+  body { font-size: 15px; }
+  .wrap { padding: 0 14px; }
+  .chead { flex-direction: column; padding: 18px; }
+  .cstat { align-self: stretch; }
+  .toc-item { grid-template-columns: 34px 1fr; }
+  .toc-meta { grid-column: 2; justify-items: start; }
+  .q { padding: 14px; }
+  .reveal { grid-template-columns: minmax(0, 1fr); }
+  .stem, .answer, .bookfix, .ot { min-width: 0; overflow-x: auto; overflow-y: hidden; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .reveal { transition: opacity 150ms ease; transform: none !important; }
+  @starting-style { .reveal:not([hidden]) { transform: none; } }
+  .btn:active, .pill:active, .opt:active, .toc-item:active, .secnav a:active, .secnav button:active { transform: none; }
+  .pbar i { transition: none; }
+}
+@media print {
+  .chapnav, .actions, .secnav, .qfoot { display: none !important; }
+  .reveal[hidden] { display: grid !important; }
+  .q { break-inside: avoid; }
+  body { background: #fff; }
+}
+</style>
+</head>
+<body>
+<header class="hero" id="top">
+  <div class="wrap">
+    <div class="kicker">CHE 303 · Chemical Engineering Thermodynamics · Term 261</div>
+    <h1>Theory Question Set</h1>
+    <p>Multiple-choice questions for the final exam. Pick an answer to check it; the reason, and any correction to the book, appear underneath.</p>
+    <div class="stats">
+      <div class="stat"><b data-total>%T</b><span>questions</span></div>
+      <div class="stat"><b id="n-book">–</b><span>from the textbook</span></div>
+      <div class="stat"><b id="n-own">–</b><span>extra (own) questions</span></div>
+      <div class="stat"><b id="score-all" data-total>0 / %T</b><span>answered (<span id="right-all">0</span> correct)</span></div>
+    </div>
+    <div class="actions">
+      <button type="button" class="btn btn-primary" id="print-btn">Print / save as PDF</button>
+      <div class="seg" role="group" aria-label="Mode">
+        <button type="button" data-mode="quiz" aria-pressed="true">Quiz mode</button>
+        <button type="button" data-mode="study" aria-pressed="false">Study mode</button>
+      </div>
+      <button type="button" class="btn btn-ghost" id="reset-all">Reset all progress</button>
+    </div>
+  </div>
+</header>
+
+<nav class="chapnav" aria-label="Chapters">
+  <div class="wrap">
+    <a class="navlabel" href="#contents">Chapters</a>
+    <i id="slot-pills"></i>
+    <a class="navlabel" href="#key" style="margin-left:6px">Key</a>
+  </div>
+</nav>
+
+<main class="wrap">
+  <section id="contents" class="panel">
+    <h2 class="sec-title">Contents</h2>
+    <p class="sub">Each chapter has its own colour. Your progress is saved in this browser.</p>
+    <div class="toc">
+<i id="slot-toc"></i>
+    </div>
+    <div class="howto">
+      <h3>How this set was built</h3>
+      <ul>
+        <li><strong>Textbook questions:</strong> every end-of-chapter problem in Smith, Van Ness, Abbott &amp; Swihart (8th ed.) that asks you to explain, prove, judge a claim or reason about a result, plus short-calculation problems that test one idea, rewritten as four-option MCQs and tagged with the problem number.</li>
+        <li><strong>Own questions:</strong> the 8th edition has no multiple-choice or FE-style problems, so extra questions cover the remaining key ideas of each chapter.</li>
+        <li><strong>Quiz mode</strong> hides answers until you choose; <strong>Study mode</strong> shows every answer and explanation. A red box marks an error in the book, with the corrected working.</li>
+      </ul>
+    </div>
+  </section>
+
+<i id="slot-chapters"></i>
+
+  <section id="key" class="panel">
+    <h2 class="sec-title">Answer key</h2>
+    <p class="sub">Click an entry to jump to its question. Answered questions turn green or red. <button type="button" class="btn" id="toggle-key" style="border-color:var(--line);padding:4px 10px;font-size:13px">Hide letters</button></p>
+    <div id="keygrid">
+<i id="slot-key"></i>
+    </div>
+    <nav class="secnav" style="border-top:1px solid var(--line);border-radius:var(--radius);margin:16px 0 0"><a href="#ch13">◀ Back</a><a href="#contents">Contents</a><a href="#top">Top ▲</a></nav>
+  </section>
+</main>
+<footer>CHE 303 study pack · Questions based on <em>Introduction to Chemical Engineering Thermodynamics</em>, 8th ed. (Smith, Van Ness, Abbott &amp; Swihart)</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" defer></script>
+<script src="data/ch01.js"></script>
+<script src="data/ch02.js"></script>
+<script src="data/ch03.js"></script>
+<script src="data/ch04.js"></script>
+<script src="data/ch05.js"></script>
+<script src="data/ch06.js"></script>
+<script src="data/ch07.js"></script>
+<script src="data/ch10.js"></script>
+<script src="data/ch12.js"></script>
+<script src="data/ch13.js"></script>
+<script>
+(() => {
+  const D = window.QDATA || [];
+  const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+  const ids = D.map(c => 'ch' + c.num);
+  let total = 0, book = 0;
+  const pills = [], toc = [], chaps = [], keys = [];
+  D.forEach((c, ci) => {
+    const n = c.qs.length, nb = c.qs.filter(q => q.src !== 'Own').length; total += n; book += nb;
+    const id = ids[ci], back = ci ? '#' + ids[ci - 1] : '#contents', skip = ci < D.length - 1 ? '#' + ids[ci + 1] : '#key';
+    pills.push(`<a class="pill" href="#${id}" data-ch="${id}" style="--c:${c.color}"><span class="pnum">${c.num}</span><span class="pbar"><i></i></span></a>`);
+    toc.push(`<a class="toc-item" href="#${id}" data-ch="${id}" style="--c:${c.color}">
+  <span class="toc-num">${c.num}</span>
+  <span class="toc-body"><span class="toc-title">${esc(c.title)}</span><span class="toc-topics">${esc(c.topics)}</span></span>
+  <span class="toc-meta"><span class="toc-count">${n} questions</span><span class="toc-prog">0 / ${n}</span><span class="pbar"><i></i></span></span>
+</a>`);
+    const cards = c.qs.map(q => {
+      const src = q.src === 'Own' ? 'Own question' : 'Book · ' + esc(q.src);
+      const opts = q.opts.map((o, i) => `<button type="button" class="opt" data-l="${'ABCD'[i]}"><span class="ol">${'ABCD'[i]}</span><span class="ot">${o}</span></button>`).join('');
+      const fix = q.fix ? `<div class="bookfix"><strong>Book error, corrected working:</strong> ${q.fix}</div>` : '';
+      return `<article class="q${q.src === 'Own' ? ' own' : ''}" id="q-${c.num}-${q.n}" data-ans="${q.ans}">
+  <header class="qh"><span class="qbadge">Q${q.n}</span><span class="qsrc">${src}</span></header>
+  <div class="stem">${q.q}</div>
+  <div class="opts" role="group" aria-label="Options">${opts}</div>
+  <div class="reveal" hidden><div class="answer"><strong>Answer: ${q.ans}.</strong> ${q.why}</div>${fix}</div>
+  <div class="qfoot"><button type="button" class="show">Show answer</button></div>
+</article>`;
+    }).join('\n');
+    chaps.push(`<section class="chapter" id="${id}" data-ch="${id}" style="--c:${c.color}">
+  <div class="chead">
+    <div class="chead-main">
+      <div class="ckicker">Chapter ${c.num}</div>
+      <h2>${esc(c.title)}</h2>
+      <p class="ctopics">${esc(c.topics)}</p>
+      <p class="cbook">${esc(c.book)} · ${nb} from the book, ${n - nb} own</p>
+    </div>
+    <div class="cstat"><div class="cnum">${n}</div><div class="clabel">questions</div>
+      <div class="cprog"><span class="answered">0</span> answered · <span class="right">0</span> correct</div>
+      <div class="pbar big"><i></i></div></div>
+  </div>
+  <nav class="secnav" aria-label="Section navigation"><a href="${back}">◀ Back</a><a href="#contents">Contents</a><a href="${skip}">Skip ▶</a><button type="button" class="reset-ch">Reset chapter</button></nav>
+  <div class="cards">${cards}</div>
+</section>`);
+    keys.push(`<div class="krow" style="--c:${c.color}"><a class="khead" href="#${id}">Chapter ${c.num}</a><div class="kcells">` +
+      c.qs.map(q => `<a class="kcell" href="#q-${c.num}-${q.n}"><span>Q${q.n}</span><b>${q.ans}</b></a>`).join('') + '</div></div>');
+  });
+  const put = (id, h) => { document.getElementById(id).outerHTML = h; };
+  put('slot-pills', pills.join('\n'));
+  put('slot-toc', toc.join('\n'));
+  put('slot-chapters', chaps.join('\n'));
+  put('slot-key', keys.join('\n'));
+  document.querySelectorAll('[data-total]').forEach(e => e.textContent = e.textContent.replace('%T', total));
+  document.getElementById('n-book').textContent = book;
+  document.getElementById('n-own').textContent = total - book;
+  const back = document.querySelector('#key .secnav a'); if (back) back.href = '#' + ids[ids.length - 1];
+  window.addEventListener('DOMContentLoaded', () => {
+    if (window.renderMathInElement) renderMathInElement(document.querySelector('main'), {
+      delimiters: [{ left: '\\(', right: '\\)', display: false }], throwOnError: false });
+    if (location.hash) { const t = document.getElementById(location.hash.slice(1)); if (t) t.scrollIntoView({ behavior: 'instant' }); }
+  });
+  document.getElementById('print-btn').addEventListener('click', () => window.print());
+})();
+</script>
+<script>
+(() => {
+  const KEY = 'che303-theory-v1';
+  let saved = {};
+  try { saved = JSON.parse(localStorage.getItem(KEY) || '{}') || {}; } catch (e) { saved = {}; }
+  const persist = () => { try { localStorage.setItem(KEY, JSON.stringify(saved)); } catch (e) {} };
+
+  const cards = [...document.querySelectorAll('.q')];
+  const chapters = [...document.querySelectorAll('.chapter')];
+
+  function apply(card, choice, quiet) {
+    const ans = card.dataset.ans;
+    card.querySelectorAll('.opt').forEach(b => {
+      b.classList.toggle('is-correct', b.dataset.l === ans);
+      b.classList.toggle('is-wrong', choice && b.dataset.l === choice && choice !== ans);
+      b.setAttribute('aria-disabled', 'true');
+    });
+    card.dataset.state = choice ? (choice === ans ? 'right' : 'wrong') : 'shown';
+    const r = card.querySelector('.reveal');
+    r.hidden = false;
+    const a = r.querySelector('.answer');
+    a.querySelector('.verdict')?.remove();
+    if (choice) {
+      const v = document.createElement('span');
+      v.className = 'verdict';
+      v.textContent = choice === ans ? 'Correct.' : `You chose ${choice}.`;
+      v.style.color = choice === ans ? 'var(--good)' : 'var(--bad)';
+      a.prepend(v);
+    }
+  }
+  function clear(card) {
+    delete card.dataset.state;
+    card.querySelectorAll('.opt').forEach(b => { b.classList.remove('is-correct', 'is-wrong'); b.removeAttribute('aria-disabled'); });
+    const r = card.querySelector('.reveal'); r.hidden = true;
+    r.querySelector('.verdict')?.remove();
+  }
+  function progress() {
+    let allA = 0, allR = 0;
+    chapters.forEach(ch => {
+      const qs = [...ch.querySelectorAll('.q')];
+      let a = 0, r = 0;
+      qs.forEach(q => { const s = saved[q.id]; if (s && s !== '?') { a++; if (s === q.dataset.ans) r++; } });
+      allA += a; allR += r;
+      const f = qs.length ? a / qs.length : 0;
+      ch.querySelector('.answered').textContent = a;
+      ch.querySelector('.right').textContent = r;
+      ch.querySelector('.pbar.big i').style.transform = `scaleX(${f})`;
+      document.querySelectorAll(`[data-ch="${ch.id}"] .pbar i`).forEach(i => i.style.transform = `scaleX(${f})`);
+      const tp = document.querySelector(`.toc-item[data-ch="${ch.id}"] .toc-prog`);
+      if (tp) tp.textContent = `${a} / ${qs.length} answered`;
+    });
+    document.getElementById('score-all').textContent = `${allA} / ${cards.length}`;
+    document.getElementById('right-all').textContent = allR;
+    document.querySelectorAll('.kcell').forEach(k => {
+      const id = k.getAttribute('href').slice(1); const q = document.getElementById(id); const s = saved[id];
+      k.classList.toggle('done-right', !!s && s !== '?' && s === q.dataset.ans);
+      k.classList.toggle('done-wrong', !!s && s !== '?' && s !== q.dataset.ans);
+    });
+  }
+
+  let mode = 'quiz';
+  try { mode = localStorage.getItem(KEY + '-mode') || 'quiz'; } catch (e) {}
+  function setMode(m) {
+    mode = m;
+    document.body.classList.toggle('study', m === 'study');
+    document.querySelectorAll('.seg button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.mode === m)));
+    cards.forEach(c => {
+      const s = saved[c.id];
+      if (s) apply(c, s === '?' ? null : s);
+      else if (m === 'study') apply(c, null);
+      else clear(c);
+    });
+    try { localStorage.setItem(KEY + '-mode', m); } catch (e) {}
+  }
+
+  document.addEventListener('click', e => {
+    const opt = e.target.closest('.opt');
+    if (opt) {
+      const card = opt.closest('.q');
+      if (card.dataset.state && saved[card.id] && saved[card.id] !== '?') return;
+      saved[card.id] = opt.dataset.l; persist(); apply(card, opt.dataset.l); progress(); return;
+    }
+    const show = e.target.closest('.show');
+    if (show) { const card = show.closest('.q'); saved[card.id] = '?'; persist(); apply(card, null); return; }
+    const rc = e.target.closest('.reset-ch');
+    if (rc) { rc.closest('.chapter').querySelectorAll('.q').forEach(q => { delete saved[q.id]; }); persist(); setMode(mode); progress(); return; }
+  });
+  document.querySelectorAll('.seg button').forEach(b => b.addEventListener('click', () => setMode(b.dataset.mode)));
+  document.getElementById('reset-all').addEventListener('click', () => {
+    if (!confirm('Reset all saved answers?')) return;
+    saved = {}; persist(); setMode(mode); progress();
+  });
+  const tk = document.getElementById('toggle-key');
+  tk.addEventListener('click', () => {
+    const g = document.getElementById('keygrid'); g.classList.toggle('keyhide');
+    tk.textContent = g.classList.contains('keyhide') ? 'Show letters' : 'Hide letters';
+  });
+
+  // highlight the chapter currently on screen
+  const pills = new Map([...document.querySelectorAll('.pill')].map(p => [p.dataset.ch, p]));
+  const io = new IntersectionObserver(entries => {
+    entries.forEach(en => {
+      if (en.isIntersecting) {
+        pills.forEach(p => p.classList.remove('active'));
+        const p = pills.get(en.target.id);
+        if (p) { p.classList.add('active'); const w = p.parentElement; w.scrollLeft = p.offsetLeft - (w.clientWidth - p.clientWidth) / 2; }
+      }
+    });
+  }, { rootMargin: '-45% 0px -50% 0px' });
+  chapters.forEach(c => io.observe(c));
+  ['contents', 'key'].forEach(id => { const e = document.getElementById(id); if (e) io.observe(e); });
+
+  setMode(mode);
+  progress();
+})();
+</script>
+</body>
+</html>
